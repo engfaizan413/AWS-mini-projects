@@ -206,31 +206,31 @@ automated-s3-file-processing/
 
 ### 1. S3 Bucket
 
-![S3 Bucket](screenshot/01-s3-bucket.png)
+![S3 Bucket](./screenshots/01-s3-bucket.png)
 
 ### 2. Lambda Function
 
-![Lambda Function](screenshot/02-lambda-function.png)
+![Lambda Function](./screenshots/02-lambda-function.png)
 
 ### 3. Execution Role
 
-![IAM Execution Role](screenshot/03-iam-execution-role.png)
+![IAM Execution Role](./screenshots/03-iam-execution-role.png)
 
 ### 4. S3 Event Logs
 
-![S3 Event Logs](screenshot/04-s3-event-logs.png)
+![S3 Event Logs](./screenshots/04-s3-event-logs.png)
 
 ### 5. Lambda Code
 
-![Lambda Code](screenshot/05-lambda-code.png)
+![Lambda Code](./screenshots/05-lambda-code.png)
 
 ### 6. S3 Uploaded Objects
 
-![S3 Uploaded Objects](screenshot/06-s3-uploaded-objects.png)
+![S3 Uploaded Objects](./screenshots/06-s3-uploaded-objects.png)
 
 ### 7. CloudWatch Logs
 
-![CloudWatch Logs](screenshot/07-cloudwatch-logs.png)
+![CloudWatch Logs](./screenshots/07-cloudwatch-logs.png)
 
 ## Conclusion
 
