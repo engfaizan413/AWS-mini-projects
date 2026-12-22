@@ -70,39 +70,39 @@ Response (`201 Created`):
 
 ### DynamoDB Table
 
-![DynamoDB Table](/screenshots/01-dynamodb-table.png)
+![DynamoDB Table](./screenshots/01-dynamodb-table.png)
 
 ### Lambda
 
-![Lambda](/screenshots/02-Lambda.png)
+![Lambda](./screenshots/02-Lambda.png)
 
 ### Execution Role
 
-![Execution Role](/screenshots/03-Execution Role.png)
+![Execution Role](./screenshots/03-Execution Role.png)
 
 ### API Gateway
 
-![API Gateway](/screenshots/04-API-Gateway.png)
+![API Gateway](./screenshots/04-API-Gateway.png)
 
 ### CloudWatch Log Streams
 
-![CloudWatch Log Streams](/screenshots/05-Cloud-Watch Log-Streams.png)
+![CloudWatch Log Streams](./screenshots/05-Cloud-Watch Log-Streams.png)
 
 ### CloudWatch Logs
 
-![CloudWatch Logs](/screenshots/06-CloudWatch-Logs.png)
+![CloudWatch Logs](./screenshots/06-CloudWatch-Logs.png)
 
 ### Postman GET
 
-![Postman GET](/screenshots/07-postman-GET.png)
+![Postman GET](./screenshots/07-postman-GET.png)
 
 ### Postman DELETE
 
-![Postman DELETE](/screenshots/08-postman-DELETE.png)
+![Postman DELETE](./screenshots/08-postman-DELETE.png)
 
 ### Postman POST
 
-![Postman POST](/screenshots/08-postman-POST.png)
+![Postman POST](./screenshots/08-postman-POST.png)
 
 ## Troubleshooting Log
 
