@@ -81,7 +81,7 @@ Send a `POST` request from Postman to `https://<api-id>.execute-api.us-east-1.am
 
 ```json
 {
-  "customerName": "Test User",
+  "customerName": "Faizan Afzal",
   "customerEmail": "engrfaizan0@gmail.com",
   "items": [{ "productId": "SKU-1", "quantity": 2, "price": 499.50 }]
 }
